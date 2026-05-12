@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Control de Tareas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Control de Tareas</h2>
+
+<form action="procesar.php" method="POST">
+
+    <label>Codigo:</label><br>
+    <input type="number" name="codigo" required><br><br>
+
+    <label>Tarea Asignacion:</label><br>
+    <input type="text" name="tarea" required><br><br>
+
+    <label>Docente:</label><br>
+    <input type="text" name="docente" required><br><br>
+
+    <label>Fecha de presentacion:</label><br>
+    <input type="date" name="fecha" required><br><br>
+
+    <label>Observaciones:</label><br>
+    <input type="text" name="observaciones" required><br><br>
+
+    <input type="submit" value="Dar asignacion">
+
+</form>
+
+</body>
+</html>
